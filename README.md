@@ -18,6 +18,7 @@
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
+| [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@
 | [0830-positions-of-large-groups](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0830-positions-of-large-groups/) | Easy |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0917-reverse-only-letters](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0917-reverse-only-letters/) | Easy |
+| [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +78,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
