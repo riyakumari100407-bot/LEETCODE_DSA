@@ -94,6 +94,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Simulation
@@ -101,6 +102,7 @@
 | ------- | ------- |
 | [0657-robot-return-to-origin](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,4 +148,5 @@
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
