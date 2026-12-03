@@ -12,6 +12,7 @@
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -41,4 +42,5 @@
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0168-excel-sheet-column-title/) | Easy |
+| [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 <!---LeetCode Topics End-->
