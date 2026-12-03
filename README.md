@@ -23,6 +23,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -34,4 +35,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
