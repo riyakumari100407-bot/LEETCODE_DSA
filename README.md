@@ -31,6 +31,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Two Pointers
@@ -91,6 +92,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -137,9 +139,11 @@
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 <!---LeetCode Topics End-->
