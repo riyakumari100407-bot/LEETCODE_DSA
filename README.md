@@ -31,6 +31,7 @@
 | [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -50,6 +51,7 @@
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0434-number-of-segments-in-a-string/) | Easy |
+| [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
