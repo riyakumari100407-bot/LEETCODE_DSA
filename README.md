@@ -37,6 +37,7 @@
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +99,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -146,6 +148,7 @@
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 | [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -153,10 +156,16 @@
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 | [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 <!---LeetCode Topics End-->
