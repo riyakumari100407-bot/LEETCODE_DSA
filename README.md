@@ -54,6 +54,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [0657-robot-return-to-origin](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,4 +67,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0657-robot-return-to-origin](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 <!---LeetCode Topics End-->
