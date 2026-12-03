@@ -17,6 +17,7 @@
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,6 +57,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0709-to-lower-case](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0709-to-lower-case/) | Easy |
+| [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
