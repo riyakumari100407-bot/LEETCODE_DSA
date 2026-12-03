@@ -21,6 +21,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +54,7 @@
 | [0231-power-of-two](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +80,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
+| [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +90,7 @@
 | ------- | ------- |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -118,4 +122,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 <!---LeetCode Topics End-->
