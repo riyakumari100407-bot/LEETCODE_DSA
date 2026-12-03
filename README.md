@@ -38,6 +38,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1670-design-front-middle-back-queue](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
+| [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
