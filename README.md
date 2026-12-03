@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0231-power-of-two](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0231-power-of-two/) | Easy |
+| [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -51,6 +52,7 @@
 | [0203-remove-linked-list-elements](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0231-power-of-two](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -108,4 +110,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0231-power-of-two/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
