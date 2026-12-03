@@ -106,6 +106,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -130,4 +131,12 @@
 | ------- | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
