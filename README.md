@@ -49,6 +49,7 @@
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
+| [0434-number-of-segments-in-a-string](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
