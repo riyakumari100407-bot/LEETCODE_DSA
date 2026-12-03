@@ -8,8 +8,7 @@ class Solution {
 
             if (i <= k) {
                 time += Math.min(tickets[i], tickets[k]);
-            } 
-            else {
+            } else {
                 time += Math.min(tickets[i], tickets[k] - 1);
             }
         }
