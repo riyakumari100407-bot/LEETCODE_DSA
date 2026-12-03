@@ -27,6 +27,7 @@
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Two Pointers
@@ -35,6 +36,7 @@
 | [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -48,6 +50,7 @@
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0231-power-of-two](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0231-power-of-two/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +97,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Bracket Sequences
