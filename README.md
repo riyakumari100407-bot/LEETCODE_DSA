@@ -22,6 +22,7 @@
 | [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -55,6 +56,7 @@
 | [0234-palindrome-linked-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -91,6 +93,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,4 +129,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 <!---LeetCode Topics End-->
