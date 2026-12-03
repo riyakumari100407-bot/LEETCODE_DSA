@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0009-palindrome-number/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -14,6 +15,7 @@
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
