@@ -23,6 +23,7 @@
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,6 +143,7 @@
 | [0225-implement-stack-using-queues](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
+| [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -149,4 +151,9 @@
 | [0232-implement-queue-using-stacks](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0641-design-circular-deque](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3829-design-ride-sharing-system](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/3829-design-ride-sharing-system/) | Medium |
 <!---LeetCode Topics End-->
