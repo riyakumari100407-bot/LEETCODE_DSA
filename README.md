@@ -59,6 +59,7 @@
 | [0709-to-lower-case](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0796-rotate-string](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0796-rotate-string/) | Easy |
+| [0830-positions-of-large-groups](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0830-positions-of-large-groups/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
