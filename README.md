@@ -15,6 +15,7 @@
 | [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
+| [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,8 +48,13 @@
 | [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
+| [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
