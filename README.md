@@ -66,6 +66,7 @@
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0917-reverse-only-letters](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0917-reverse-only-letters/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,4 +93,9 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0844-backspace-string-compare/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 <!---LeetCode Topics End-->
