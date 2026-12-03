@@ -14,6 +14,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +46,7 @@
 | [0168-excel-sheet-column-title](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0205-isomorphic-strings](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
