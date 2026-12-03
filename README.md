@@ -27,6 +27,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -38,6 +39,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0125-valid-palindrome](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
