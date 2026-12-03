@@ -16,6 +16,7 @@
 | [0242-valid-anagram](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,4 +62,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0383-ransom-note/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 <!---LeetCode Topics End-->
