@@ -55,6 +55,7 @@
 | [0541-reverse-string-ii](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0657-robot-return-to-origin/) | Easy |
+| [0709-to-lower-case](https://github.com/riyakumari100407-bot/LEETCODE_DSA/tree/main/0709-to-lower-case/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
